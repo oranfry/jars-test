@@ -7,9 +7,9 @@ class Collection extends \OranFry\Jars\Core\Report
     public function __construct()
     {
         $this->listen = [
-            'album' => (object) [
+            'album' => [
                 'children' => [
-                    'tracks' => (object) [
+                    'tracks' => [
                         'sorter' => fn ($a, $b) => $a->number <=> $b->number,
                     ],
                 ],
